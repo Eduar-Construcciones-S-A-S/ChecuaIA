@@ -163,6 +163,7 @@ const findEquivalentPendingReservation = async ({ phone, planId, people, selecte
     .eq('id_plan', planId)
     .eq('cantidad_personas', people)
     .eq('aprobado', false)
+    .is('taquilla_request_id', null)
     .eq('plan_fechas.fecha', dateValue)
 
   query = hasHour ? query.eq('plan_horas.hora', timeValue) : query.is('id_hora', null)
