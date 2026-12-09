@@ -608,7 +608,7 @@ function App() {
             handleBuggyCountChange={handleBuggyCountChange} handleBuggySeatChange={handleBuggySeatChange}
           />
         } />
-        <Route path="/taquilla" element={<TaquillaPage />} />
+        <Route path="/taquilla" element={<TaquillaPage theme={theme} toggleTheme={toggleTheme} />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </Router>
