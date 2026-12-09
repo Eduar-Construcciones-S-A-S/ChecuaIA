@@ -9,6 +9,7 @@ import {
   getBuggyShape
 } from './services/buggyService';
 import HomePage from './pages/HomePage';
+import TaquillaLightPage from './pages/TaquillaLightPage';
 
 function App() {
   const { t } = useTranslation();
@@ -607,6 +608,7 @@ function App() {
             handleBuggyCountChange={handleBuggyCountChange} handleBuggySeatChange={handleBuggySeatChange}
           />
         } />
+        <Route path="/taquilla" element={<TaquillaLightPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </Router>
